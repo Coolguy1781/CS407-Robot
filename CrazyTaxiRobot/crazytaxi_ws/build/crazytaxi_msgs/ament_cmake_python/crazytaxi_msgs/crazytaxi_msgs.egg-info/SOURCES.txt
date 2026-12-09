@@ -1,0 +1,9 @@
+setup.py
+crazytaxi_msgs/__init__.py
+crazytaxi_msgs.egg-info/PKG-INFO
+crazytaxi_msgs.egg-info/SOURCES.txt
+crazytaxi_msgs.egg-info/dependency_links.txt
+crazytaxi_msgs.egg-info/top_level.txt
+crazytaxi_msgs/msg/__init__.py
+crazytaxi_msgs/msg/_taxi_detection.py
+crazytaxi_msgs/msg/_taxi_detection_array.py

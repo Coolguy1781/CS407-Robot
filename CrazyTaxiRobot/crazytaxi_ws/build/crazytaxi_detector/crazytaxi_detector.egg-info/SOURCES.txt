@@ -1,0 +1,15 @@
+package.xml
+setup.cfg
+setup.py
+crazytaxi_detector/__init__.py
+crazytaxi_detector/camera_publisher.py
+crazytaxi_detector/yolo_detector.py
+crazytaxi_detector.egg-info/PKG-INFO
+crazytaxi_detector.egg-info/SOURCES.txt
+crazytaxi_detector.egg-info/dependency_links.txt
+crazytaxi_detector.egg-info/entry_points.txt
+crazytaxi_detector.egg-info/requires.txt
+crazytaxi_detector.egg-info/top_level.txt
+crazytaxi_detector.egg-info/zip-safe
+launch/crazytaxi.launch.py
+resource/crazytaxi_detector

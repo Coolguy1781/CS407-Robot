@@ -1,0 +1,10 @@
+# generated from rosidl_cmake/cmake/rosidl_cmake_aggregate_target-extras.cmake.in
+
+# Create a convenience aggregate target crazytaxi_msgs::crazytaxi_msgs
+# that links all generated interface targets, so downstream packages can use
+# a single modern CMake target name instead of ${crazytaxi_msgs_TARGETS}.
+if(crazytaxi_msgs_TARGETS AND NOT TARGET crazytaxi_msgs::crazytaxi_msgs)
+  add_library(crazytaxi_msgs::crazytaxi_msgs INTERFACE IMPORTED)
+  set_target_properties(crazytaxi_msgs::crazytaxi_msgs PROPERTIES
+    INTERFACE_LINK_LIBRARIES "${crazytaxi_msgs_TARGETS}")
+endif()

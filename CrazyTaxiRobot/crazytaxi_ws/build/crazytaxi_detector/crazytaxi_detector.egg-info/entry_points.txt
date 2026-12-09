@@ -1,0 +1,3 @@
+[console_scripts]
+camera_publisher = crazytaxi_detector.camera_publisher:main
+yolo_detector = crazytaxi_detector.yolo_detector:main

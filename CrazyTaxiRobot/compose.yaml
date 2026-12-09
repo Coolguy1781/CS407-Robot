@@ -1,0 +1,16 @@
+services:
+  ros2:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: crazytaxi_ros2
+    volumes:
+      - ./crazytaxi_ws:/workspace/crazytaxi_ws
+      - ./models:/workspace/models
+      - ./output:/workspace/output
+    devices:
+      - /dev/video0:/dev/video0
+      - /dev/video1:/dev/video1
+    stdin_open: true
+    tty: true
+    command: bash

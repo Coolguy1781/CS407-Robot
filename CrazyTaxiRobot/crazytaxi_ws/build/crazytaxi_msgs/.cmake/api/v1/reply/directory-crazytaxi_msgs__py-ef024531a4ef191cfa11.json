@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "crazytaxi_msgs__py",
+		"source" : "/workspace/crazytaxi_ws/build/crazytaxi_msgs/crazytaxi_msgs__py"
+	}
+}

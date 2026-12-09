@@ -1,0 +1,7 @@
+{
+  "package_name": "crazytaxi_msgs",
+  "non_idl_tuples": [
+    "/workspace/crazytaxi_ws/src/crazytaxi_msgs:msg/TaxiDetection.msg",
+    "/workspace/crazytaxi_ws/src/crazytaxi_msgs:msg/TaxiDetectionArray.msg"
+  ]
+}
